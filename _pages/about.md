@@ -30,11 +30,9 @@ My research primarily moves between and interacts with three broad questions I h
 
 1). **How do we store and represent linguistic information we encounter from different speakers, in specific lects, and within specific environments?** How can we *computationally* disentangle the contributions of distributional v. social information to these representations, if they can be meaningfully discretized, when analyzing online and offline measures of cross-speaker/lect/context processing? And, how does this knowledge change or adapt over the course of the life-span and as a function of (recent) experience and exposure?
 
-2). **How can we take a more rigorous and quantitative approach to measuring the amount of (ambient) linguistic exposure and experience people have?** What does measuring experience and exposure mean for different populations, especially where there is divergence about labeling oneself a speaker and problems of prestige or prejudice? How can we more effectively engage *marginalized but not marginal communities* in (psycho)linguistics research?
+2). **How can we take a more rigorous and quantitative approach to measuring the amount of (ambient) linguistic exposure and experience people have?** What does measuring experience and exposure mean for different populations, especially where there is divergence about labeling oneself a speaker and problems of prestige or prejudice? What are the limits of language modeling in capturing and predicting these other forms of sociopragmatic and experiential knowledge?
 
-3). **How pervasive, automatic, and homogeneous is prediction during language processing?** To what extent do task effects and design choices, including the context of study, influence indices of online processing? How might predictive processing be scaffolded by offline features? 
-
-Some conceptually non-orthogonal research I have been involved with includes: fieldwork with contextual felicity constraints in Bura, a Chadic language; corpus research on adjective and binomial ordering preferences cross-linguistically in children and adults; and, the use of codeswitching in multilingual Haitian-American Hip Hop as a strategy to negotiate the terms of so-called linguistic authenticity.   
+3). **How pervasive, automatic, and homogeneous is prediction during language processing?** To what extent do task effects and design choices, including the context of study, influence indices of online processing? How might predictive processing be scaffolded by offline features?   
 
 Feel free to explore my [Projects](/projects/) to see how I have engaged with these questions thus far!
 
